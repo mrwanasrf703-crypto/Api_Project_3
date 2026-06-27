@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Media_Center\\source\\repos\\WebApplication26\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F18274EA-FF80-4D64-9A93-0C69F0E171E5}|WebApplication26\\WebApplication26.csproj|c:\\users\\media_center\\source\\repos\\webapplication26\\webapplication26\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F18274EA-FF80-4D64-9A93-0C69F0E171E5}|WebApplication26\\WebApplication26.csproj|solutionrelative:webapplication26\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\Media_Center\\source\\repos\\WebApplication26\\WebApplication26\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "WebApplication26\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\Media_Center\\source\\repos\\WebApplication26\\WebApplication26\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "WebApplication26\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAqwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T20:26:51.304Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
